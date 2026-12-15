@@ -1,0 +1,20 @@
+{
+  "name": "py3o",
+  "package": "py3o-template",
+  "version": "1.0.0",
+  "title": "مكتبة py3o للغة APL",
+  "description": "مكتبة py3o للغة APL. كلمات عربية للغة APL تلف حزمة py3o.",
+  "entry": "py3o_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py3o-template"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py3o"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py3o"
+}
