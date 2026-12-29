@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة py3o للغة APL
 
 مكتبة py3o للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `py3o`.
